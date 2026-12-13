@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class:NURUL IMAN SAFFIYA BINTI CHE AZAM / DIT2H
+
+Part     | What changed with Bootstrap                      | Classes that did it
+Buttons  | Jadi butang warna-warni, besar dan jelaS         |btn, btn-primary, btn-secondary, btn-success
+Card     | Jadi kad cantik ada border dan butang biru       |card, card-img-top, card-body, card-title, card-text
+Table    | Ada garisan, baris belang-belang, hover highlight|table, table-striped, table-hover
+Grid     | Susun sendiri ikut saiz skrin, tak bertindih     |row, row-cols-1, row-cols-md-2, row-cols-lg-4, g-3, col
+Navbar   | Jadi bar biru, kat phone jadi butang hamburger   |navbar, navbar-expand-lg, navbar-dark, bg-primary, navbar-toggler, collapse, navbar-nav, nav-link
+Alert    | Jadi kotak kuning, boleh tutup dengan x          |alert, alert-warning, alert-dismissible, fade, show, btn-close
+Modal    | Jadi pop-up tengah-tengah page                   |modal, fade, modal-dialog, modal-content, modal-header, modal-body, modal-footer
+
+At phone width (375 px):
+- Plain blocks     :Semua bertindih dan bersepah, susah nak baca
+- Bootstrap blocks :Semua tersusun elok, 1 sebaris je
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+-Navbar, Alert, Modal - sebab butang hamburger, butang tutup alert dan pop-up semua perlukan JavaScript untuk berfungsi
+
+Which classes made the biggest difference, and why?
+-Navbar, Alert, Modal - sebab butang hamburger, butang tutup alert dan pop-up semua perlukan JavaScript untuk berfungsi
+
+One situation where Bootstrap might not be the best choice:
+-Kalau nak buat design yang sangat unik / lain dari biasa, sebab Bootstrap nampak sama je semua website, dan file dia berat kalau page tu simple je
